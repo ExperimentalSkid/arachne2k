@@ -21,7 +21,7 @@ beautifulsoup4==4.15.0
     # via -r requirements.txt
 blinker==1.9.0
     # via streamlit
-certifi==2026.7.22
+certifi==2026.10.18
     # via
     #   httpcore
     #   httpx
